@@ -31,6 +31,5 @@ Satoshi loads from Fontshare. Montserrat, Work Sans and Inter are bundled.
 - The mobile frame has no contact form or footer. Both follow the spacing of the other mobile sections.
 - The mobile frame shows three of the six services, and so does the page.
 - "Full Branding" and "Strategic Planning" have empty icon boxes on desktop.
-- "Georiga" in the footer address is spelled as in the design.
 - Social links point to `#`; the form is not connected to a backend.
 - `work-*.webp` and the Nespola, Fahrly, Palitra and Joma logos are captures; replace them with the original exports.

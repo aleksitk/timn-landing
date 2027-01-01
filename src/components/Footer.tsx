@@ -13,7 +13,7 @@ export default function Footer() {
     <footer className="footer">
       <div className="footer__inner">
         <address>
-          <strong>Georiga , Tbilisi</strong>
+          <strong>Georgia , Tbilisi</strong>
           <span>Berbuki Street 7 - 0117</span>
           <a className="footer__phone" href="tel:+995599234077">
             <img src={phone} alt="" /> + 995 599 234 077
