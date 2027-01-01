@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="124" height="124" viewBox="667 415 124 124" fill="none"><defs><radialGradient id="glow-hero-paint49_radial" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(729 477.002) scale(62.0013)">
+<stop offset="0.03" stop-color="white"/>
+<stop offset="0.0677" stop-color="#8417FF"/>
+<stop offset="1" stop-color="#050320" stop-opacity="0"/>
+</radialGradient></defs><path d="M729 539C763.24 539 791 511.24 791 477C791 442.76 763.24 415 729 415C694.76 415 667 442.76 667 477C667 511.24 694.76 539 729 539Z" fill="url(#glow-hero-paint49_radial)"/></svg>

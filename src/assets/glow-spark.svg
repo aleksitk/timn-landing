@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="72" viewBox="126 5340 64 72" fill="none"><defs><radialGradient id="glow-spark-paint6_radial" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(158 5376) scale(32.0007 36.0008)">
+<stop offset="0.03" stop-color="white"/>
+<stop offset="0.0677" stop-color="#8417FF"/>
+<stop offset="1" stop-color="#050320" stop-opacity="0"/>
+</radialGradient></defs><path opacity="0.44" d="M158 5412C175.67 5412 190 5395.88 190 5376C190 5356.12 175.67 5340 158 5340C140.33 5340 126 5356.12 126 5376C126 5395.88 140.33 5412 158 5412Z" fill="url(#glow-spark-paint6_radial)"/></svg>

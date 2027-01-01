@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="840" viewBox="300 3764 840 840" fill="none"><defs><radialGradient id="glow-companies-paint33_radial" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(720.002 4184.01) scale(420.009)">
+<stop offset="0.0677" stop-color="#8317FF"/>
+<stop offset="0.5926" stop-color="#050320"/>
+<stop offset="1" stop-color="#050320" stop-opacity="0"/>
+</radialGradient></defs><path d="M720 4604C951.96 4604 1140 4415.96 1140 4184C1140 3952.04 951.96 3764 720 3764C488.04 3764 300 3952.04 300 4184C300 4415.96 488.04 4604 720 4604Z" fill="url(#glow-companies-paint33_radial)" fill-opacity="0.15"/></svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="232" height="232" viewBox="612 356 232 232" fill="none"><defs><filter id="hero-star-filter10_d" x="623.894" y="367" width="208.211" height="218" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="4"/>
+<feGaussianBlur stdDeviation="4.5"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.5176 0 0 0 0 0.0902 0 0 0 0 1 0 0 0 1 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow" result="shape"/>
+</filter><linearGradient id="hero-star-paint40_linear" x1="668.432" y1="375.333" x2="947.982" y2="825.225" gradientUnits="userSpaceOnUse">
+<stop stop-color="#8417FF"/>
+<stop offset="1" stop-color="#8417FF" stop-opacity="0"/>
+</linearGradient><filter id="hero-star-filter11_d" x="720.391" y="464.391" width="15.2166" height="15.2166" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feMorphology radius="0.8" operator="dilate" in="SourceAlpha" result="effect1_dropShadow"/>
+<feOffset/>
+<feGaussianBlur stdDeviation="1"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 1 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow" result="shape"/>
+</filter></defs><g opacity="0.1">
+<g filter="url(#hero-star-filter10_d)">
+<path d="M728 372L752.41 396.87L786.78 391.1L791.91 425.56L823.11 441.1L807 472L823.11 502.9L791.91 518.43L786.78 552.9L752.41 547.13L728 572L703.59 547.13L669.22 552.9L664.09 518.43L632.89 502.9L649 472L632.89 441.1L664.09 425.56L669.22 391.1L703.59 396.87L728 372Z" fill="#050320"/>
+</g>
+<path d="M728 356L730.51 464.28L796.18 378.15L734.57 467.23L838.32 436.15L736.12 472L838.32 507.85L734.57 476.77L796.18 565.85L730.51 479.72L728 588L725.49 479.72L659.82 565.85L721.43 476.77L617.68 507.85L719.88 472L617.68 436.15L721.43 467.23L659.82 378.15L725.49 464.28L728 356Z" fill="url(#hero-star-paint40_linear)"/>
+<g filter="url(#hero-star-filter11_d)">
+<circle cx="728" cy="472" r="4.81" fill="white"/>
+</g>
+</g></svg>

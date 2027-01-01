@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="52" height="52" viewBox="80 30 52 52" fill="none"><defs><linearGradient id="logo-mark-paint35_linear" x1="92.6487" y1="34.3333" x2="155.306" y2="135.171" gradientUnits="userSpaceOnUse">
+<stop stop-color="#8417FF"/>
+<stop offset="1" stop-color="#8417FF" stop-opacity="0"/>
+</linearGradient><linearGradient id="logo-mark-paint36_linear" x1="92.6486" y1="34.3333" x2="121.225" y2="70.7568" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+<stop offset="1" stop-color="white" stop-opacity="0"/>
+</linearGradient><filter id="logo-mark-filter9_d" x="102.018" y="52.0185" width="7.9636" height="7.9636" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feMorphology radius="0.8" operator="dilate" in="SourceAlpha" result="effect1_dropShadow"/>
+<feOffset/>
+<feGaussianBlur stdDeviation="1"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 1 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow" result="shape"/>
+</filter></defs><path d="M106 30L112.35 36.47L121.28 34.97L122.62 43.93L130.73 47.97L126.54 56L130.73 64.03L122.62 68.07L121.28 77.03L112.35 75.53L106 82L99.65 75.53L90.72 77.03L89.38 68.07L81.27 64.03L85.46 56L81.27 47.97L89.38 43.93L90.72 34.97L99.65 36.47L106 30Z" fill="#050320"/><path d="M106 30L106.56 54.27L121.28 34.97L107.47 54.93L130.73 47.97L107.82 56L130.73 64.03L107.47 57.07L121.28 77.03L106.56 57.73L106 82L105.44 57.73L90.72 77.03L104.53 57.07L81.27 64.03L104.18 56L81.27 47.97L104.53 54.93L90.72 34.97L105.44 54.27L106 30Z" fill="url(#logo-mark-paint35_linear)"/><path d="M106 30L112.35 36.47L121.28 34.97L122.62 43.93L130.73 47.97L126.54 56L130.73 64.03L122.62 68.07L121.28 77.03L112.35 75.53L106 82L99.65 75.53L90.72 77.03L89.38 68.07L81.27 64.03L85.46 56L81.27 47.97L89.38 43.93L90.72 34.97L99.65 36.47L106 30Z" fill="url(#logo-mark-paint36_linear)" fill-opacity="0.1"/><g filter="url(#logo-mark-filter9_d)">
+<circle cx="106" cy="56" r="1.18" fill="white"/>
+</g></svg>
