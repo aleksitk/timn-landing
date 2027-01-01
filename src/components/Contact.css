@@ -1,0 +1,61 @@
+.contact { background: var(--navy); color: #fdfdfd; overflow: hidden; }
+.contact__inner { position: relative; width: 1440px; height: 956px; margin: 0 auto; padding-top: 100px; }
+.contact .heading p { margin-top: 28px; }
+.contact__spark {
+  position: absolute;
+  left: 126px;
+  top: 104px;
+  width: 64px;
+  height: 72px;
+  background: url('../assets/glow-spark.svg') center / contain no-repeat;
+  animation: pulse 4s ease-in-out infinite;
+}
+.contact__spark--right { left: 1221px; animation-delay: -2s; }
+.contact__map img { position: absolute; }
+.contact__map img:first-child { left: 400px; top: 281px; width: 640px; height: 289px; opacity: 0.1; }
+.contact__map img:last-child { left: 400px; top: 264px; width: 640px; height: 310px; }
+
+.contact__form { position: absolute; left: 160px; top: 280px; display: grid; grid-template-columns: 540px 540px; gap: 40px; width: 1120px; }
+.contact input, .contact textarea {
+  width: 100%;
+  height: 72px;
+  padding: 0 28px;
+  border: 1px solid transparent;
+  border-radius: 0;
+  background: #0e0e23;
+  color: #fdfdfd;
+  font: 500 16px/16px var(--sans);
+  transition: border-color 0.25s;
+}
+.contact ::placeholder { color: #fdfdfd; opacity: 1; }
+.contact input:focus, .contact textarea:focus { border-color: var(--violet); outline: none; }
+.contact textarea { grid-column: 1 / -1; height: 220px; padding: 28px; line-height: 20px; resize: none; }
+.contact button {
+  grid-column: 1 / -1;
+  justify-self: center;
+  width: 258px;
+  height: 72px;
+  border: 0;
+  background: #fff;
+  color: var(--navy);
+  font: 500 16px/16px var(--sans);
+  cursor: pointer;
+  transition: background 0.25s, color 0.25s;
+}
+.contact button:hover { background: var(--violet); color: #fff; }
+.contact__status { grid-column: 1 / -1; margin: -16px 0 0; color: #a9b1cf; font-size: 14px; line-height: 20px; text-align: center; }
+
+/* No mobile version of this section in the design; it follows the spacing of the other mobile sections */
+@media (max-width: 1199px) {
+  .contact__inner { width: 390px; height: auto; padding: 56px 0 72px; }
+  .contact__spark { display: none; }
+  .contact .heading p { width: 326px; margin: 20px auto 0; }
+  .contact__map { position: absolute; left: 0; top: 200px; width: 390px; height: 190px; }
+  .contact__map img:first-child { left: 0; top: 10px; width: 390px; height: 176px; }
+  .contact__map img:last-child { display: none; }
+  .contact__form { position: relative; left: 32px; top: 0; grid-template-columns: 326px; gap: 16px; width: 326px; margin-top: 48px; }
+  .contact input { height: 56px; padding: 0 20px; }
+  .contact textarea { height: 160px; padding: 20px; }
+  .contact button { width: 240px; height: 56px; margin-top: 16px; font-size: 14px; }
+  .contact__status { margin-top: 0; }
+}
