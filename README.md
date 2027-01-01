@@ -2,6 +2,8 @@
 
 React + TypeScript + plain CSS (Vite), built from the TiMN Figma file: desktop 1440, mobile 390 and the mobile menu.
 
+Requires Node 20 or newer (tested on 20.11 and 22.9).
+
 ```bash
 npm install
 npm run dev      # local development
